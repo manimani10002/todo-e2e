@@ -23,7 +23,7 @@ export default function App() {
   return (
     <main className="app">
       <header className="app-header">
-        <h1>Todo List</h1>
+        <h1>Todo List - Docker</h1>
         <p>오늘 해야 할 일을 관리하세요.</p>
       </header>
 
